@@ -5,6 +5,7 @@
 - [perplexity](https://www.perplexity.ai/)
 - [claude](https://claude.ai)
 - [chatgpt](https://chatgpt.com/)
+- [caniuse](https://caniuse.com/)
 
 ## Graphs & Charts
 - [rosencharts](https://rosencharts.com/)
